@@ -14,7 +14,7 @@ Este repositorio tiene la, finalidad de documentar cada una de las practicas rea
 4. Practica 4
 5. Practica 5
 6. Practica 6
-7. Practica 7
+7. Practica 7 - ADR de arquitectura (cooperativa de buses)
 8. Practica 8
 9. Practica 9
 10. Practica 10
