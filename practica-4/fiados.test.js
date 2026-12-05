@@ -5,7 +5,8 @@ function test(nombre, fn) {
         fn();
         console.log(`✅ ${nombre}`);
     } catch (error) {
-        console.log(`❌ ${nombre}: ${error.message}`);
+        console.error(`❌ ${nombre}: ${error.message}`);
+        process.exitCode = 1;
     }
 }
 
