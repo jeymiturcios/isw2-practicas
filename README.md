@@ -15,7 +15,7 @@ Este repositorio tiene la, finalidad de documentar cada una de las practicas rea
 5. Practica 5
 6. Practica 6
 7. Practica 7 - ADR de arquitectura (cooperativa de buses)
-8. Practica 8
+8. Practica 8 - Integración continua (GitHub Actions) y GitHub Pages: https://jeymiturcios.github.io/isw2-practicas/
 9. Practica 9
 10. Practica 10
 
